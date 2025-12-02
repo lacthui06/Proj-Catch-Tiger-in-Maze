@@ -7,7 +7,8 @@ This version is **pure Python** using **pygame**, no web/CSS required.
 ## Features
 - Grid world (15 x 41 to 115 x 41) with traps and noisy signals.
 - Algorithms included (baseline working):
-  - Brute Force
+  - Brut![IMG_4592](https://github.com/user-attachments/assets/9d177da0-1dc9-4386-ac68-5219f7f0931c)
+e Force
   - Greedy (signal-based)
   - BFS (frontier exploration)
   - DFS
