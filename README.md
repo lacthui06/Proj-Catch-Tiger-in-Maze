@@ -17,10 +17,8 @@ This version is **pure Python** using **pygame**, no web/CSS required.
 ## Controls
 - **Space**: Pause/Resume
 - **R**: Reset (same params, new seed)
-- **Tab**: Cycle algorithms
 - **Up/Down**: Change grid size preset (10/20/30)
 - **Right/Left**: Speed step (delay)
-- **S**: Save a screenshot
 - **Esc**: Quit
 
 Enjoy!
